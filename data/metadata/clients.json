@@ -16,5 +16,14 @@
     "document_filename": "prep proposal.docx",
     "document_uploaded_at": "2026-06-10T03:34:12.561563+00:00",
     "chunk_count": 13
+  },
+  "jan": {
+    "client_id": "jan",
+    "name": "jan",
+    "created_at": "2026-06-10T19:03:17.842961+00:00",
+    "has_document": false,
+    "document_filename": null,
+    "document_uploaded_at": null,
+    "chunk_count": 0
   }
 }

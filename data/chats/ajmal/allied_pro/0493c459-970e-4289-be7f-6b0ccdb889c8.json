@@ -4,7 +4,7 @@
   "client_id": "allied_pro",
   "title": "my name is shumaila",
   "created_at": "2026-06-10T03:37:08.465480+00:00",
-  "updated_at": "2026-06-10T03:37:08.465544+00:00",
+  "updated_at": "2026-06-10T19:02:23.035399+00:00",
   "messages": [
     {
       "role": "user",
@@ -13,6 +13,14 @@
     {
       "role": "assistant",
       "content": "⚠️ This question appears to be outside the scope of the uploaded requirements document.\n\nI can help you with:\n- Questions about **Allied Pro**'s requirements\n- Suggestions and risk analysis based on the document\n- Step-by-step development task breakdowns\n\nPlease try asking about the client's features, requirements, or development plan."
+    },
+    {
+      "role": "user",
+      "content": "how are you"
+    },
+    {
+      "role": "assistant",
+      "content": "❌ An error occurred: The api_key client option must be set either by passing api_key to the client or by setting the GROQ_API_KEY environment variable"
     }
   ]
 }
