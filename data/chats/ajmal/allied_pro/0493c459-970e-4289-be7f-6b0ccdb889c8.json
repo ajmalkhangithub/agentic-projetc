@@ -1,0 +1,18 @@
+{
+  "thread_id": "0493c459-970e-4289-be7f-6b0ccdb889c8",
+  "user_id": "ajmal",
+  "client_id": "allied_pro",
+  "title": "my name is shumaila",
+  "created_at": "2026-06-10T03:37:08.465480+00:00",
+  "updated_at": "2026-06-10T03:37:08.465544+00:00",
+  "messages": [
+    {
+      "role": "user",
+      "content": "my name is shumaila"
+    },
+    {
+      "role": "assistant",
+      "content": "⚠️ This question appears to be outside the scope of the uploaded requirements document.\n\nI can help you with:\n- Questions about **Allied Pro**'s requirements\n- Suggestions and risk analysis based on the document\n- Step-by-step development task breakdowns\n\nPlease try asking about the client's features, requirements, or development plan."
+    }
+  ]
+}

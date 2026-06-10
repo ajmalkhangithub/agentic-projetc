@@ -1,0 +1,124 @@
+Allied Pro - Software Requirements Document
+==========================================
+Version: 1.0
+Date: June 2025
+Client: Allied Pro Enterprises
+
+1. PROJECT OVERVIEW
+-------------------
+Allied Pro requires a comprehensive enterprise web application to manage their
+business operations, client relationships, and internal workflows. The system
+must be scalable, secure, and accessible to users across multiple devices.
+
+2. FUNCTIONAL REQUIREMENTS
+---------------------------
+
+2.1 User Authentication & Access Control
+- The system must support OAuth2-based authentication (Google, Microsoft).
+- Passwords must be hashed using bcrypt with a minimum cost factor of 12.
+- Role-based access control (RBAC) with three roles: Admin, Manager, and User.
+- Session timeout after 30 minutes of inactivity.
+- Two-factor authentication (2FA) must be optional but available for all users.
+- Admins can create, deactivate, and manage user accounts.
+
+2.2 Dashboard & Analytics
+- A real-time analytics dashboard visible to Managers and Admins.
+- Dashboard must display: active users, recent transactions, monthly revenue chart.
+- Data refresh interval: every 60 seconds automatically.
+- Users should be able to customise which widgets appear on their dashboard.
+- Export dashboard data to PDF and Excel formats.
+
+2.3 Client Management
+- CRM module to add, edit, and archive client profiles.
+- Each client profile stores: name, contact info, industry, contract status.
+- Managers can assign clients to specific users.
+- Activity log visible per client showing all interactions.
+
+2.4 Document & Report Generation
+- Automated PDF report generation for monthly summaries.
+- Reports must include: company logo, data tables, charts, and page numbers.
+- Users can schedule reports to be generated and emailed automatically.
+- Support for custom report templates.
+
+2.5 REST API
+- A RESTful API must be provided for third-party integrations.
+- API must enforce rate limiting: 1000 requests/hour per API key.
+- API responses must follow JSON:API specification.
+- API documentation must be auto-generated using Swagger/OpenAPI 3.0.
+- Versioned API endpoints (e.g., /api/v1/, /api/v2/).
+
+2.6 Notifications & Communication
+- Email notification system using SMTP with HTML templates.
+- In-app notifications with read/unread status.
+- Notifications triggered by: new assignments, status changes, report availability.
+- Users can configure their notification preferences.
+
+2.7 Data Import & Export
+- Bulk data import from CSV and Excel files with validation.
+- Export data to CSV, Excel, and JSON formats.
+- Import/export history with status tracking.
+
+2.8 Audit Logging
+- All user actions must be logged: login, logout, data changes, exports.
+- Audit logs must be immutable and stored for a minimum of 2 years.
+- Admins can search and filter audit logs.
+
+2.9 Multi-language Support
+- The interface must support English (default) and Arabic (RTL layout).
+- Language selection available in user profile settings.
+- All UI labels, messages, and validations must be translatable.
+
+2.10 Mobile Responsiveness
+- The web application must be fully responsive on mobile, tablet, and desktop.
+- Minimum supported screen width: 320px.
+- Touch-friendly UI components.
+
+3. NON-FUNCTIONAL REQUIREMENTS
+--------------------------------
+
+3.1 Performance
+- Page load time must not exceed 3 seconds under normal load.
+- The system must support at least 500 concurrent users without degradation.
+- Database queries must be optimised with proper indexing.
+
+3.2 Security
+- All data in transit must use TLS 1.2 or higher (HTTPS only).
+- All sensitive data at rest must be encrypted using AES-256.
+- SQL injection, XSS, and CSRF protections must be implemented.
+- Regular security audits and penetration testing (quarterly).
+- GDPR compliance for any EU user data.
+
+3.3 Availability & Reliability
+- System uptime: 99.9% (less than 8.7 hours downtime per year).
+- Automated daily database backups with 30-day retention.
+- Graceful degradation: system should remain partially functional during failures.
+
+3.4 Scalability
+- Architecture must support horizontal scaling.
+- Must be containerised using Docker.
+- Cloud deployment ready (AWS or Azure).
+
+4. TECHNOLOGY STACK (RECOMMENDED)
+-----------------------------------
+- Frontend: React.js with TypeScript
+- Backend: Python (FastAPI or Django REST Framework)
+- Database: PostgreSQL (primary), Redis (caching)
+- Storage: AWS S3 or Azure Blob Storage for file uploads
+- CI/CD: GitHub Actions
+- Containerisation: Docker + Docker Compose
+- Monitoring: Prometheus + Grafana
+
+5. PROJECT CONSTRAINTS
+-----------------------
+- Budget: Approximately $80,000 USD
+- Timeline: 6 months from project kickoff
+- Team size: 5 developers (2 frontend, 2 backend, 1 DevOps)
+- Must use existing Allied Pro branding guidelines.
+
+6. ACCEPTANCE CRITERIA
+-----------------------
+- All 10 functional modules pass UAT (User Acceptance Testing).
+- Load testing confirms 500 concurrent users supported.
+- Security audit passes with no critical vulnerabilities.
+- Documentation delivered: API docs, user manual, deployment guide.
+- Training sessions conducted for admin users.

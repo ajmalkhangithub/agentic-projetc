@@ -1,0 +1,20 @@
+{
+  "allied_pro": {
+    "client_id": "allied_pro",
+    "name": "Allied Pro",
+    "created_at": "2026-06-09T22:04:26.071453+00:00",
+    "has_document": true,
+    "document_filename": "SiteLedger_Client_Change_Request_Document.docx",
+    "document_uploaded_at": "2026-06-09T22:05:39.581198+00:00",
+    "chunk_count": 16
+  },
+  "skinsense_ai": {
+    "client_id": "skinsense_ai",
+    "name": "Skinsense AI",
+    "created_at": "2026-06-10T03:33:31.142186+00:00",
+    "has_document": true,
+    "document_filename": "prep proposal.docx",
+    "document_uploaded_at": "2026-06-10T03:34:12.561563+00:00",
+    "chunk_count": 13
+  }
+}

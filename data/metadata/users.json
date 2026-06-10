@@ -1,0 +1,26 @@
+{
+  "admin": {
+    "user_id": "admin",
+    "username": "admin",
+    "role": "admin",
+    "created_at": "2026-06-09T22:01:58.826519+00:00"
+  },
+  "shumaila": {
+    "user_id": "shumaila",
+    "username": "shumaila",
+    "role": "user",
+    "created_at": "2026-06-09T22:06:19.804601+00:00"
+  },
+  "musa": {
+    "user_id": "musa",
+    "username": "musa",
+    "role": "user",
+    "created_at": "2026-06-10T03:34:36.335114+00:00"
+  },
+  "ajmal": {
+    "user_id": "ajmal",
+    "username": "ajmal",
+    "role": "user",
+    "created_at": "2026-06-10T03:35:43.791142+00:00"
+  }
+}

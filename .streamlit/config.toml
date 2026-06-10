@@ -1,0 +1,7 @@
+[server]
+# Disable file watcher to prevent warnings from optional transformer vision modules
+fileWatcherType = "none"
+
+[browser]
+# Suppress the "you can now view your Streamlit app" banner in terminal
+gatherUsageStats = false
